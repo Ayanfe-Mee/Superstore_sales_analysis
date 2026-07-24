@@ -43,7 +43,7 @@ The dashboard enables business stakeholders to monitor KPIs, identify profitable
 - Interactive Reporting
 ### Files 
 - Dashboard Screenshot
-- Dataset (csv) [Download the Dataset](Sample%20-%20Superstore.xlsx)
+- Dataset (xlsx) [Download the Dataset](Sample%20-%20Superstore.xlsx)
 
 
 
