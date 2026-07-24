@@ -4,3 +4,26 @@ Interactive Power BI dashboard analyzing Superstore sales, profit, discounts, cu
 This project presents an interactive Power BI dashboard developed to analyze Superstore sales performance, profitability, customer segments, shipping modes, and regional trends.
 The dashboard enables business stakeholders to monitor KPIs, identify profitable product categories, evaluate discount strategies, and track revenue over time.
 ## Dashboard Preview
+### Business Questions Answered
+- Which product category generates the highest profit?
+- Which category generates the most revenue?
+- Which customer segment contributes the most revenue?
+- Which region is the most profitable?
+- Which shipping mode generates the highest revenue?
+- How do monthly sales change over time?
+- What is the overall profit margin?
+### KPIs
+- Total Revenue
+- Total Profit
+- Quantity Sold
+- Profit Margin
+- Average Discount
+- Total Orders
+### Dashboard Features 
+- Executive dashboard
+- Interactive filters
+- Revenue analysis
+- Profit analysis
+- Regional comparison
+- Sales trend analysis
+- Customer segmentation
