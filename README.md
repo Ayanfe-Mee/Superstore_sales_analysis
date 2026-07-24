@@ -27,3 +27,23 @@ The dashboard enables business stakeholders to monitor KPIs, identify profitable
 - Regional comparison
 - Sales trend analysis
 - Customer segmentation
+### Tools Used 
+- Power BI
+- Power Query
+- DAX
+- Data Modeling
+### Skills Demonstrated
+- Data Cleaning
+- Data Visualization
+- Dashboard Design
+- Business Intelligence
+- KPI Development
+- DAX Measures
+- Interactive Reporting
+### Files 
+- Dashboard Screenshot
+- Dataset (csv)
+
+
+
+
